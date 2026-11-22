@@ -37,6 +37,7 @@ highlightCode: 代码
 highlightAnime: 动漫
 highlightBooks: 读书
 highlightMusic: 音乐
-highlightBooksDetail: 微信读书书单
-highlightMusicDetail: 网易云音乐
+highlightCodeDetail: 只是直接跳转到 github
+highlightBooksDetail: 只是一个微信读书的书单
+highlightMusicDetail: 只是网易云音乐的主页
 feedLabel: 项目列表

@@ -39,6 +39,7 @@ highlightCode: Code
 highlightAnime: Anime
 highlightBooks: Books
 highlightMusic: Music
-highlightBooksDetail: WeRead booklist
-highlightMusicDetail: NetEase Cloud Music
+highlightCodeDetail: Just a direct link to GitHub
+highlightBooksDetail: Just a WeRead booklist
+highlightMusicDetail: Just my NetEase Cloud Music profile
 feedLabel: Projects
