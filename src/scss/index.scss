@@ -546,6 +546,11 @@ body { min-height: 100vh; position: relative; overflow-x: hidden; }
   list-style: disc;
 }
 
+.module-index ul {
+  padding-inline-start: 1.25em;
+  list-style: circle;
+}
+
 .highlight--ongoing, .highlight--topic { --accent: var(--cyan); }
 .highlight--suicide { --accent: #b8a0ff; }
 
