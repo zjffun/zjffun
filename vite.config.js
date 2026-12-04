@@ -11,9 +11,13 @@ const localeFiles = {
   'index.html': path.resolve(__dirname, 'publish/i18n/index.en.yaml'),
   'index.zh.html': path.resolve(__dirname, 'publish/i18n/index.zh-CN.yaml'),
 };
+localeFiles['ongoing.html'] = localeFiles['index.html'];
+localeFiles['ongoing.zh.html'] = localeFiles['index.zh.html'];
+
+const ongoingTemplateFile = path.resolve(__dirname, 'publish/ongoing.html');
 const templateFile = path.resolve(__dirname, 'publish/index.html');
 const analyticsFile = path.resolve(__dirname, 'publish/common/analytics.html');
-const homepageFiles = new Set([templateFile, analyticsFile, ...Object.values(localeFiles)]);
+const homepageFiles = new Set([templateFile, ongoingTemplateFile, analyticsFile, ...Object.values(localeFiles)]);
 
 const i18nHtmlPlugin = {
   name: 'i18n-html',
@@ -30,7 +34,8 @@ const i18nHtmlPlugin = {
       if (!Object.hasOwn(localeFiles, name)) return _html;
 
       const data = YAML.parse(readFileSync(localeFiles[name], 'utf8'));
-      const templateHtml = readFileSync(templateFile, 'utf8').replace(
+      const pageTemplate = name.startsWith('ongoing') ? ongoingTemplateFile : templateFile;
+      const templateHtml = readFileSync(pageTemplate, 'utf8').replace(
         /<%=\s*require\(['"]!!raw-loader!\.\/common\/analytics\.html['"]\)\.default\s*%>/,
         () => readFileSync(analyticsFile, 'utf8'),
       );
@@ -79,6 +84,14 @@ export default defineConfig({
       input: {
         en: path.resolve(__dirname, 'index.html'),
         zh: path.resolve(__dirname, 'index.zh.html'),
+        ongoing: path.resolve(__dirname, 'ongoing.html'),
+        ongoingZh: path.resolve(__dirname, 'ongoing.zh.html'),
+        aboutSuicide: path.resolve(__dirname, 'about-suicide.html'),
+        death: path.resolve(__dirname, 'death.html'),
+        freedom: path.resolve(__dirname, 'freedom.html'),
+        loneliness: path.resolve(__dirname, 'loneliness.html'),
+        meaning: path.resolve(__dirname, 'meaning.html'),
+        love: path.resolve(__dirname, 'love.html'),
       },
     },
   },

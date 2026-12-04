@@ -43,3 +43,20 @@ highlightCodeDetail: Just a direct link to GitHub
 highlightBooksDetail: Just a WeRead booklist
 highlightMusicDetail: Just my NetEase Cloud Music profile
 feedLabel: Projects
+ongoingTitle: In progress
+ongoingDetail: A list of things to do
+ongoingHref: ./ongoing.html
+ongoingBack: Back to home
+ongoingHome: ./index.html
+ongoingItems:
+  - Make the zjffun homepage a blog
+  - Watch anime and blog about the anime I love
+  - Watch videos and blog about the anime I love
+  - Read books and blog about the ones I love
+  - Think about life
+topicTitles:
+  death: Death
+  freedom: Freedom
+  loneliness: Loneliness
+  meaning: Meaning
+  love: Love

@@ -528,3 +528,95 @@ body { min-height: 100vh; position: relative; overflow-x: hidden; }
   .highlight { min-height: 140px; }
   .node a { padding-block: 16px; }
 }
+
+.homepage-notes {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--card-gap);
+}
+
+.ongoing {
+  display: grid;
+  gap: 8px;
+  padding: 16px 20px 16px 42px;
+  border: 1px solid var(--line-strong);
+  border-top-color: var(--cyan);
+  background: var(--bg-2);
+  color: var(--dim-2);
+  list-style: disc;
+}
+
+.highlight--ongoing, .highlight--topic { --accent: var(--cyan); }
+.highlight--suicide { --accent: #b8a0ff; }
+
+.personal-note {
+  display: grid;
+  gap: 24px;
+  max-width: 720px;
+  margin-inline: auto;
+  padding: clamp(24px, 6vw, 64px) clamp(16px, 5vw, 40px);
+  line-height: 1.8;
+
+  h1 { font-size: clamp(2rem, 6vw, 3rem); font-weight: 700; }
+  h2 { font-size: 1.25rem; font-weight: 700; }
+  p { margin-top: 12px; color: var(--dim-2); }
+  a { color: var(--cyan); }
+  &__intro { margin-top: 0; }
+
+  &__videos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 265px), 1fr));
+    gap: 16px;
+    margin-top: 12px;
+    list-style: none;
+
+    li {
+      background: var(--bg-2);
+      border: 1px solid var(--line-strong);
+    }
+
+    a { display: block; padding: 8px 12px; }
+  }
+
+  &__cover {
+    position: relative;
+    display: grid;
+    place-items: center;
+    padding: 0;
+    cursor: pointer;
+    background: var(--bg-2);
+    color: var(--fg);
+
+    img { width: 100%; height: 100%; object-fit: cover; }
+    span {
+      position: absolute;
+      display: grid;
+      place-items: center;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: rgba(7, 8, 13, 0.8);
+    }
+
+    &:focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
+  }
+
+  &__cover,
+  &__video {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: 0;
+  }
+
+  &__cover[hidden], &__video[hidden] { display: none; }
+  &__video { display: block; }
+
+  > a:first-child { justify-self: start; }
+
+  .highlight { color: var(--fg); }
+  a:focus-visible { outline: 2px solid var(--cyan); outline-offset: 3px; }
+}
+
+@media (max-width: 520px) {
+  .homepage-notes { grid-template-columns: 1fr; }
+}

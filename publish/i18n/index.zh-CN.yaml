@@ -41,3 +41,20 @@ highlightCodeDetail: 只是直接跳转到 github
 highlightBooksDetail: 只是一个微信读书的书单
 highlightMusicDetail: 只是网易云音乐的主页
 feedLabel: 项目列表
+ongoingTitle: 进行中
+ongoingDetail: 列出要做的事
+ongoingHref: ./ongoing.zh.html
+ongoingBack: 返回首页
+ongoingHome: ./index.zh.html
+ongoingItems:
+  - zjffun 首页改为博客
+  - 看动漫，为喜欢的动漫写博客
+  - 看视频，为喜欢的动漫写博客
+  - 看书，为喜欢的书写博客
+  - 思考人生
+topicTitles:
+  death: 死亡
+  freedom: 自由
+  loneliness: 孤独
+  meaning: 意义
+  love: 爱

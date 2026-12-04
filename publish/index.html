@@ -92,6 +92,19 @@
           </a>
         </nav>
 
+        <div class="homepage-notes">
+          <a class="highlight highlight--ongoing" href="<%= htmlWebpackPlugin.options.zi18n.ongoingHref %>">
+            <span class="highlight__title"><%= htmlWebpackPlugin.options.zi18n.ongoingTitle %></span>
+            <span class="highlight__detail"><%= htmlWebpackPlugin.options.zi18n.ongoingDetail %></span>
+          </a>
+
+          <% for (const [slug, title] of Object.entries(htmlWebpackPlugin.options.zi18n.topicTitles)) { %>
+            <a class="highlight highlight--topic" href="./<%- slug %>.html">
+              <span class="highlight__title"><%- title %></span>
+            </a>
+          <% } %>
+        </div>
+
         <section class="feed" aria-label="<%- htmlWebpackPlugin.options.zi18n.feedLabel %>">
           <ul class="feed__list">
             <li class="node">
