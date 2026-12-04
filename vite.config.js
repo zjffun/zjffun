@@ -91,6 +91,8 @@ export default defineConfig({
         freedom: path.resolve(__dirname, 'freedom.html'),
         loneliness: path.resolve(__dirname, 'loneliness.html'),
         meaning: path.resolve(__dirname, 'meaning.html'),
+        'fight-club': path.resolve(__dirname, 'books/fight-club.html'),
+        'siddhartha': path.resolve(__dirname, 'books/siddhartha.html'),
         love: path.resolve(__dirname, 'love.html'),
         all: path.resolve(__dirname, 'all.html'),
         psychology: path.resolve(__dirname, 'psychology.html'),
