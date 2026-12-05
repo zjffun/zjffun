@@ -63,3 +63,12 @@
   text-overflow: ellipsis;
   white-space: nowrap;
 }
+
+.itemCoverLink {
+  display: block;
+}
+
+.itemCoverLink:focus-visible {
+  outline: 3px solid #000;
+  outline-offset: -4px;
+}

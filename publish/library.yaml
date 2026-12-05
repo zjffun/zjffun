@@ -1,0 +1,52 @@
+# Entries with the same update date are listed in editorial order, newest first.
+- slug: cross-road
+  zh: 十字路口
+  en: Cross Road
+  kinds: [anime, book]
+  intro: [新海诚的动画短片，以及由它改编的小说。, Makoto Shinkai’s short film and its novel adaptation.]
+  image: /covers/cross-road.jpg
+  # Film still from https://www.cwfilms.jp/products/article/zkai-crossroad.html
+- slug: voices-of-a-distant-star
+  zh: 星之声
+  en: Voices of a Distant Star
+  kinds: [anime, note]
+  intro: [微信读书还没加上，再看一遍动漫, Still waiting for it on WeRead. Time to watch the anime again.]
+- slug: five-centimeters-per-second
+  zh: 秒速5厘米
+  en: 5 Centimeters per Second
+  kinds: [anime, book, note]
+  intro: [刚才又略读了小说一些片段，好好再读一遍，现在更能共鸣了。, I skimmed a few passages again. I want to reread the novel properly. It resonates more now.]
+- slug: little-witch-academia
+  zh: 小魔女学园
+  en: Little Witch Academia
+  kinds: [anime, note]
+  intro: [相信的心就是你的魔法, A believing heart is your magic.]
+- slug: my-little-pony
+  zh: 小马宝莉
+  en: My Little Pony
+  kinds: [anime, note]
+  intro: [友谊是魔法, Friendship is magic.]
+- slug: edgerunners
+  zh: 赛博朋克：边缘行者
+  en: 'Cyberpunk: Edgerunners'
+  kinds: [anime, note]
+  topics: [meaning]
+  intro: [看了很多遍，之前幻想自己会是 David，现在是普通公司职员。, I used to imagine I’d be David. Now I work an ordinary office job.]
+- slug: about-suicide
+  zh: 关于自杀
+  en: On suicide
+  kinds: [note]
+  topics: [death]
+  intro: [预防自杀的视频，以及一些思考。, Videos on suicide prevention and some personal reflections.]
+- {slug: escape-from-freedom, zh: 逃避自由, en: Escape from Freedom, kinds: [book], topics: [freedom]}
+- {slug: fight-club, zh: 搏击俱乐部, en: Fight Club, kinds: [book], topics: [meaning]}
+- {slug: siddhartha, zh: 悉达多, en: Siddhartha, kinds: [book], topics: [meaning]}
+- {slug: the-art-of-loving, zh: 爱的艺术, en: The Art of Loving, kinds: [book], topics: [love]}
+- {slug: the-agony-of-eros, zh: 爱欲之死, en: The Agony of Eros, kinds: [book], topics: [love]}
+- {slug: why-love-hurts, zh: 爱，为什么痛？, en: Why Love Hurts, kinds: [book], topics: [love]}
+- {slug: the-love-trap, zh: 爱的陷阱, en: The Love Trap, kinds: [book], topics: [love]}
+- {slug: the-end-of-love, zh: 爱的终结, en: The End of Love, kinds: [book], topics: [love]}
+- {slug: madame-bovary, zh: 包法利夫人, en: Madame Bovary, kinds: [book], topics: [love]}
+- {slug: the-evolution-of-love, zh: 爱的进化论, en: The Course of Love, kinds: [book], topics: [love]}
+- {slug: reinventing-your-life, zh: 生活的陷阱, en: Reinventing Your Life, kinds: [book], topics: [psychology]}
+- {slug: the-power-of-self-compassion, zh: 自我关怀的力量, en: Self-Compassion, kinds: [book], topics: [psychology]}

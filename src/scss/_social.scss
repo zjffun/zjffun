@@ -1,0 +1,109 @@
+.social {
+  --link-inset: 9px;
+  --social-accent: var(--fg);
+
+  display: flex;
+  flex-wrap: wrap;
+  grid-column: 1 / -1;
+  gap: 4px 8px;
+  min-width: 0;
+  padding-top: 8px;
+
+
+  &__link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+    min-height: 44px;
+    padding: 6px var(--link-inset);
+    border: 0;
+    box-shadow: inset 0 0 0 1px transparent;
+    border-radius: 2px;
+    color: var(--muted);
+    font-size: 0.8rem;
+    font-weight: 500;
+    line-height: 1.3;
+    text-decoration: none;
+
+    @media (prefers-reduced-motion: no-preference) {
+      transition: background-color 150ms ease, box-shadow 150ms ease, color 150ms ease;
+    }
+
+    &--bilibili { --social-accent: #176984; }
+    &--youtube { --social-accent: #b5262d; }
+    &--tieba { --social-accent: #455b9e; }
+    &--xiaohongshu { --social-accent: #ac3058; }
+    &--weread { --social-accent: #285ca1; }
+    &--netease { --social-accent: #c40019; }
+
+    &:focus-visible {
+      background-color: color-mix(in srgb, var(--social-accent) 12%, transparent);
+      color: var(--social-accent);
+      outline: 2px solid var(--social-accent);
+      outline-offset: -2px;
+    }
+
+    @media (hover: hover) {
+      &:hover {
+        background-color: color-mix(in srgb, var(--social-accent) 12%, transparent);
+        box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--social-accent) 42%, transparent);
+        color: var(--social-accent);
+      }
+    }
+  }
+
+  &__icon {
+    position: relative;
+    display: grid;
+    place-items: center;
+    flex: 0 0 24px;
+    width: 24px;
+    height: 24px;
+    color: var(--social-accent);
+    font-size: 0.85rem;
+    font-weight: 700;
+    line-height: 1;
+  }
+
+  &__icon img {
+    display: block;
+    border-radius: 3px;
+  }
+
+  &__link--youtube &__icon {
+    &::before {
+      content: '';
+      width: 20px;
+      height: 14px;
+      border-radius: 3px;
+      background: #ff0033;
+    }
+
+    &::after {
+      content: '';
+      position: absolute;
+      width: 5px;
+      height: 6px;
+      background: #fff;
+      clip-path: polygon(0 0, 100% 50%, 0 100%);
+    }
+  }
+}
+
+@media (max-width: 520px) {
+  .social {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: 4px;
+
+    &__link {
+      gap: 6px;
+      padding-inline: 4px;
+    }
+  }
+}
+
+@media (max-width: 380px) {
+  .social { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

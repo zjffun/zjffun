@@ -1,0 +1,7 @@
+<a class="back" href="<%- routes.topics %>">← <%- t.topics %></a><h1><%- title %></h1>
+<% if (!children.length) { %><p class="muted"><%- t.emptyTopic %></p><% } %>
+<% for (const entry of children.filter(e => e.updated)) { %>
+  <a class="topic-note" href="<%- entry.href %>"><h2><%- entry.title %></h2><p><%- entry.summary %></p></a>
+<% } %>
+<% if (children.some(e => !e.updated)) { %><section><h2 class="small-heading"><%- t.bookList %></h2>
+  <ul class="reading-list"><% for (const entry of children.filter(e => !e.updated)) { %><li><%- entry.title %></li><% } %></ul></section><% } %>

@@ -1,0 +1,8 @@
+<h1><%- t.gallery %></h1>
+<div class="shelf">
+  <% for (const item of gallery) { %><div class="shelf-item">
+    <% if (item.entry) { %><a href="<%- item.entry.href %>"><img src="<%- item.image %>" alt="" loading="lazy"><strong><%- item.entry.title %></strong><small><%- t.readNote %> →</small></a>
+    <% } else { %><img src="<%- item.image %>" alt="" loading="lazy"><strong><%- item.name %></strong><% } %>
+    <div class="sources"><% for(const link of item.sources) { %><a href="<%- link.url %>" target="_blank" rel="noreferrer"><%- link.label %> ↗</a><% } %></div>
+  </div><% } %>
+</div>

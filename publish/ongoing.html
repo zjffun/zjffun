@@ -1,21 +1,2 @@
-<!doctype html>
-<html lang="<%= htmlWebpackPlugin.options.zi18n.lang %>">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
-    <link rel="stylesheet" href="/src/scss/index.scss" />
-    <title><%= htmlWebpackPlugin.options.zi18n.ongoingTitle %> | ZJFFUN</title>
-  </head>
-  <body>
-    <main class="personal-note">
-      <a href="<%= htmlWebpackPlugin.options.zi18n.ongoingHome %>">← <%= htmlWebpackPlugin.options.zi18n.ongoingBack %></a>
-      <h1><%= htmlWebpackPlugin.options.zi18n.ongoingTitle %></h1>
-      <ul class="ongoing">
-        <% for (const item of htmlWebpackPlugin.options.zi18n.ongoingItems) { %>
-          <li><%- item %></li>
-        <% } %>
-      </ul>
-    </main>
-  </body>
-</html>
+<h1><%- t.ongoingTitle %></h1>
+<ul class="tasks"><% for (const task of t.ongoingItems) { %><li><%- task %></li><% } %></ul>

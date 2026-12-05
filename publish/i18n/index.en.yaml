@@ -35,9 +35,9 @@ mhxyDesc: A collection of guides and tools for 梦幻西游.
 zan: Zan
 zanDesc: A tag-based notebook for what you watch and read.
 highlightsLabel: Featured links
-highlightCode: Code
+highlightCode: GitHub
 highlightAnime: Anime
-highlightBooks: Books
+highlightBooks: WeRead
 highlightMusic: Music
 highlightCodeDetail: Just a direct link to GitHub
 highlightBooksDetail: Just a WeRead booklist
@@ -45,14 +45,14 @@ highlightMusicDetail: Just my NetEase Cloud Music profile
 feedLabel: Projects
 ongoingTitle: In progress
 ongoingDetail: A list of things to do
-ongoingHref: ./ongoing.html
+ongoingHref: ./pages/ongoing.html
 ongoingBack: Back to home
-ongoingHome: ./index.html
+ongoingHome: ../index.html
 ongoingItems:
   - Make the zjffun homepage a blog
-  - Watch anime and blog about the anime I love
-  - Watch videos and blog about the anime I love
-  - Read books and blog about the ones I love
+  - "Watch anime and blog about the anime I love (5 Centimeters per Second, Cyberpunk: Edgerunners, Voices of a Distant Star)"
+  - "Watch videos and blog about the videos I love"
+  - "Read books and blog about the ones I love (5 Centimeters per Second)"
   - Think about life
 topicTitles:
   death: Death
@@ -62,3 +62,31 @@ topicTitles:
   love: Love
   psychology: Psychology
 allModulesTitle: All modules
+languageLabel: Language
+themeLabel: Theme
+darkTheme: Dark
+topicsLabel: Topics
+
+home: Home
+all: All
+topics: Topics
+projects: Projects
+recent: Latest updates
+browseAll: Browse all
+openEntry: Open entry
+readNote: Read note
+gallery: Anime collection
+bookList: Reading list
+written: With notes
+pending: Note to come
+sections: Site index
+other: Keep reading
+filter: Filter entries
+allWorks: All works
+noMatches: No entries match these filters.
+original: Written in Chinese
+resource: Film and book
+allTasks: Full list
+emptyTopic: The first note on this topic is still to come.
+kinds: {anime: Anime, book: Books, note: Essays}
+navLabel: Main navigation

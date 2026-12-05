@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="<%- t.lang %>">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="<%- description %>">
+  <title><%- title %> · ZJFFUN</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <script>
+    try {
+      const theme = localStorage.getItem('theme');
+      if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme;
+      if (location.pathname === '/' || location.pathname === '/index.html') {
+        const lang = localStorage.getItem('langCode') || navigator.language.split('-')[0];
+        if (lang === 'zh') location.replace('/index.zh.html' + location.search + location.hash);
+      }
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="/src/scss/index.scss">
+  <script type="module" src="/src/js/index.js"></script>
+  <%= analytics %>
+</head>
+<body>
+  <header class="masthead"><div class="shell nav-row">
+    <nav class="main-nav" aria-label="<%- t.navLabel %>">
+      <% for (const key of ['home','all','topics','projects']) { %>
+        <a href="<%- routes[key] %>" <%= active === key ? 'aria-current="' + (page === key ? 'page' : 'location') + '"' : '' %>><%- t[key] %></a>
+      <% } %>
+    </nav>
+    <div class="preferences">
+      <% if (alternate) { %><a class="language" data-lang="<%- zh ? 'en' : 'zh' %>" href="<%- alternate %>" lang="<%- zh ? 'en' : 'zh-CN' %>" hreflang="<%- zh ? 'en' : 'zh-CN' %>"><%- zh ? 'English' : '中文' %></a><% } else { %><span class="original" lang="zh-CN">中文原文</span><% } %>
+      <button class="theme-toggle" type="button" hidden aria-pressed="false" aria-label="<%- t.darkTheme %>" title="<%- t.themeLabel %>">
+        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14a8 8 0 0 1-10-10 8.5 8.5 0 1 0 10 10Z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+      </button>
+    </div>
+  </div></header>
+  <main class="shell page page--<%- page %>"><%= content %></main>
+  <footer class="shell footer"><%= social %></footer>
+</body>
+</html>

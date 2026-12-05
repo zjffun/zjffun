@@ -1,6 +1,7 @@
 [
  {
   "name": "小马宝莉",
+  "page": "../../pages/my-little-pony.html",
   "coverImage": "O-wrO_o0gj7wSg4nzLSqi",
   "image": "img/O-wrO_o0gj7wSg4nzLSqi.webp",
   "links": {
@@ -26,6 +27,7 @@
  },
  {
   "name": "赛博朋克 边缘行者",
+  "page": "../../pages/edgerunners.html",
   "coverImage": "AEmTOZvlpwiS0HQ5zYqX2",
   "image": "img/AEmTOZvlpwiS0HQ5zYqX2.webp",
   "links": {
@@ -134,6 +136,7 @@
  },
  {
   "name": "秒速5厘米",
+  "page": "../../pages/five-centimeters-per-second.html",
   "coverImage": "eCoRGvbcdNePMuo0Hxsqx",
   "image": "img/eCoRGvbcdNePMuo0Hxsqx.webp",
   "links": {
@@ -150,6 +153,7 @@
  },
  {
   "name": "小魔女学园",
+  "page": "../../pages/little-witch-academia.html",
   "coverImage": "SH5icev9ec7YFIimbk00i",
   "image": "img/SH5icev9ec7YFIimbk00i.webp",
   "links": {
@@ -235,6 +239,7 @@
  },
  {
   "name": "星之声",
+  "page": "../../pages/voices-of-a-distant-star.html",
   "coverImage": "P_kV_aI3BJpSdxISvvLsm",
   "image": "img/P_kV_aI3BJpSdxISvvLsm.webp",
   "links": {

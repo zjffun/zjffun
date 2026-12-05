@@ -1,0 +1,9 @@
+<div class="reader">
+  <a class="back" href="<%- parent.href %>">← <%- parent.title %></a>
+  <div class="meta"><%- entry.category %><% if (entry.updated) { %> <time datetime="<%- entry.updated %>"><%- entry.date %></time><% } %></div>
+  <h1><%- entry.title %></h1>
+  <div class="prose"><%= body %><% if (!entry.updated && !body.trim()) { %><p class="muted"><%- t.pending %></p><% } %></div>
+  <% if (related.length) { %><nav class="read-next" aria-label="<%- t.other %>"><h2 class="small-heading"><%- t.other %></h2>
+    <% for (const next of related) { %><a href="<%- next.href %>"><%- next.title %> →</a><% } %>
+  </nav><% } %>
+</div>

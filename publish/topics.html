@@ -1,0 +1,6 @@
+<h1><%- t.topics %></h1>
+<div class="topic-grid">
+  <% for(const [slug,label] of topics) { const children = entries.filter(e => e.topics.includes(slug)); %>
+    <a href="<%- topicUrl(slug) %>"><h2><%- label %> <span aria-hidden="true">↗</span></h2><p><%- children.length ? children.slice(0,3).map(e => e.title).join(zh ? '、' : ' · ') : t.emptyTopic %></p></a>
+  <% } %>
+</div>
