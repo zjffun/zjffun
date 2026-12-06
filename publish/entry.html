@@ -1,9 +1,84 @@
 <div class="reader">
-  <a class="back" href="<%- parent.href %>">← <%- parent.title %></a>
+  <div class="reader-toolbar">
+    <a class="back" href="<%- parent.href %>">← <%- parent.title %></a>
+    <% if (dev) { %>
+      <button class="reader-edit" type="button" data-edit-page="<%- entry.href %>"><%- zh ? '编辑' : 'Edit' %></button>
+      <span class="page-edit-receipt" role="status"></span>
+    <% } else { %>
+      <a class="reader-edit" href="https://github.com/zjffun/zjffun/edit/main<%- entry.href %>"><%- zh ? '在 GitHub 编辑' : 'Edit on GitHub' %></a>
+    <% } %>
+  </div>
+  <% if (dev) { %>
+    <dialog class="page-editor" aria-labelledby="page-editor-title">
+      <div class="page-editor-layout">
+        <header>
+          <h2 id="page-editor-title"><%- entry.title %></h2>
+          <p role="status"></p>
+        </header>
+        <section class="page-editor-content" data-source-view>
+          <div data-conflicts hidden></div>
+          <textarea id="page-source" aria-label="<%- zh ? '正文 HTML' : 'Page HTML' %>" rows="16" spellcheck="false" autocapitalize="off" autocomplete="off"></textarea>
+        </section>
+        <section class="page-editor-content" data-draft-view hidden>
+          <h3><%- zh ? '恢复草稿' : 'Restore a draft' %></h3>
+          <ul data-draft-list></ul>
+        </section>
+        <footer class="page-edit-actions" data-source-actions>
+          <button type="button" data-discard-editor><%- zh ? '丢弃草稿' : 'Discard draft' %></button>
+          <button type="button" data-close-editor><%- zh ? '关闭' : 'Close' %></button>
+          <button type="button" class="page-edit-primary" data-save-editor><%- zh ? '保存到文件' : 'Save to file' %></button>
+        </footer>
+        <footer class="page-edit-actions" data-draft-actions hidden>
+          <button type="button" data-dismiss-drafts><%- zh ? '关闭' : 'Close' %></button>
+          <button type="button" class="page-edit-primary" data-start-fresh><%- zh ? '另开草稿' : 'Start a new draft' %></button>
+        </footer>
+      </div>
+    </dialog>
+  <% } %>
   <div class="meta"><%- entry.category %><% if (entry.updated) { %> <time datetime="<%- entry.updated %>"><%- entry.date %></time><% } %></div>
   <h1><%- entry.title %></h1>
+  <% if (entry.cover) { %>
+    <img class="reader-cover" src="<%- entry.cover.src %>" width="<%- entry.cover.width %>" height="<%- entry.cover.height %>" alt="<%- zh ? '《' + entry.title + '》封面' : 'Cover of ' + entry.title %>">
+  <% } %>
   <div class="prose"><%= body %><% if (!entry.updated && !body.trim()) { %><p class="muted"><%- t.pending %></p><% } %></div>
   <% if (related.length) { %><nav class="read-next" aria-label="<%- t.other %>"><h2 class="small-heading"><%- t.other %></h2>
     <% for (const next of related) { %><a href="<%- next.href %>"><%- next.title %> →</a><% } %>
   </nav><% } %>
+  <% if (dev) { %>
+    <script>
+      {
+        const editButton = document.querySelector('[data-edit-page]');
+        const status = document.querySelector('.page-edit-receipt');
+        const zh = document.documentElement.lang.startsWith('zh');
+        let editor;
+        function loadEditor() {
+          editor ||= import('/src/js/page-editor.js');
+          return editor;
+        }
+        function showFailure(error) {
+          status.textContent = zh ? '编辑器加载失败，请刷新后重试。' : 'The editor failed to load. Reload and try again.';
+          console.error('Page editor failed to load:', error);
+        }
+        editButton.addEventListener('click', async () => {
+          editButton.disabled = true;
+          status.textContent = zh ? '正在打开编辑器…' : 'Opening editor…';
+          try {
+            const { openFromPage } = await loadEditor();
+            await openFromPage();
+          } catch (error) {
+            editButton.disabled = false;
+            showFailure(error);
+          }
+        });
+        try {
+          const file = editButton.dataset.editPage;
+          if (sessionStorage.getItem('zjffun:active-draft:' + file) ||
+              sessionStorage.getItem('zjffun:page-draft:' + file) ||
+              sessionStorage.getItem('zjffun:page-saved:' + file)) {
+            loadEditor().then(({ restoreEditor }) => restoreEditor()).catch(showFailure);
+          }
+        } catch {}
+      }
+    </script>
+  <% } %>
 </div>

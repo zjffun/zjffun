@@ -21,6 +21,11 @@ languageLink?.addEventListener('click', () => {
   try { localStorage.setItem('langCode', languageLink.dataset.lang); } catch {}
 });
 
+for (const link of document.querySelectorAll('.reader > .prose a[href]')) {
+  link.target = '_blank';
+  link.relList.add('noopener');
+}
+
 const filters = document.querySelector('.filters');
 if (filters) {
   const rows = [...document.querySelectorAll('.entries li')];
@@ -30,10 +35,8 @@ if (filters) {
     const kind = query.get('kind');
     const radio = [...filters.elements.kind].find(input => input.value === kind);
     (radio || filters.elements.kind[0]).checked = true;
-    filters.elements.notes.checked = query.get('notes') === '1';
     for (const row of rows) {
-      row.hidden = (radio && kind !== 'all' && !row.dataset.kinds.split(' ').includes(kind)) ||
-        (filters.elements.notes.checked && row.dataset.note !== 'true');
+      row.hidden = Boolean(radio && kind !== 'all' && !row.dataset.kinds.split(' ').includes(kind));
     }
     empty.hidden = rows.some(row => !row.hidden);
     if (languageLink) languageLink.search = location.search;
@@ -43,8 +46,6 @@ if (filters) {
     const kind = filters.elements.kind.value;
     if (kind === 'all') url.searchParams.delete('kind');
     else url.searchParams.set('kind', kind);
-    if (filters.elements.notes.checked) url.searchParams.set('notes', '1');
-    else url.searchParams.delete('notes');
     history.replaceState(null, '', url);
     applyFilters();
   });

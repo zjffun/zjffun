@@ -9,33 +9,33 @@
 - slug: voices-of-a-distant-star
   zh: 星之声
   en: Voices of a Distant Star
-  kinds: [anime, note]
+  kinds: [anime]
   intro: [微信读书还没加上，再看一遍动漫, Still waiting for it on WeRead. Time to watch the anime again.]
 - slug: five-centimeters-per-second
   zh: 秒速5厘米
   en: 5 Centimeters per Second
-  kinds: [anime, book, note]
+  kinds: [anime, book]
   intro: [刚才又略读了小说一些片段，好好再读一遍，现在更能共鸣了。, I skimmed a few passages again. I want to reread the novel properly. It resonates more now.]
 - slug: little-witch-academia
   zh: 小魔女学园
   en: Little Witch Academia
-  kinds: [anime, note]
+  kinds: [anime]
   intro: [相信的心就是你的魔法, A believing heart is your magic.]
 - slug: my-little-pony
   zh: 小马宝莉
   en: My Little Pony
-  kinds: [anime, note]
+  kinds: [anime]
   intro: [友谊是魔法, Friendship is magic.]
 - slug: edgerunners
   zh: 赛博朋克：边缘行者
   en: 'Cyberpunk: Edgerunners'
-  kinds: [anime, note]
+  kinds: [anime]
   topics: [meaning]
   intro: [看了很多遍，之前幻想自己会是 David，现在是普通公司职员。, I used to imagine I’d be David. Now I work an ordinary office job.]
 - slug: about-suicide
   zh: 关于自杀
   en: On suicide
-  kinds: [note]
+  kinds: [essay]
   topics: [death]
   intro: [预防自杀的视频，以及一些思考。, Videos on suicide prevention and some personal reflections.]
 - {slug: escape-from-freedom, zh: 逃避自由, en: Escape from Freedom, kinds: [book], topics: [freedom]}
@@ -44,9 +44,97 @@
 - {slug: the-art-of-loving, zh: 爱的艺术, en: The Art of Loving, kinds: [book], topics: [love]}
 - {slug: the-agony-of-eros, zh: 爱欲之死, en: The Agony of Eros, kinds: [book], topics: [love]}
 - {slug: why-love-hurts, zh: 爱，为什么痛？, en: Why Love Hurts, kinds: [book], topics: [love]}
-- {slug: the-love-trap, zh: 爱的陷阱, en: The Love Trap, kinds: [book], topics: [love]}
+- {slug: the-love-trap, zh: 爱的陷阱, en: ACT with Love, kinds: [book], topics: [love]}
 - {slug: the-end-of-love, zh: 爱的终结, en: The End of Love, kinds: [book], topics: [love]}
 - {slug: madame-bovary, zh: 包法利夫人, en: Madame Bovary, kinds: [book], topics: [love]}
 - {slug: the-evolution-of-love, zh: 爱的进化论, en: The Course of Love, kinds: [book], topics: [love]}
-- {slug: reinventing-your-life, zh: 生活的陷阱, en: Reinventing Your Life, kinds: [book], topics: [psychology]}
+- slug: reinventing-your-life
+  zh: 生活的陷阱
+  en: When Life Hits Hard
+  kinds: [book]
+  topics: [psychology]
+  cover: {src: /covers/reinventing-your-life.webp, width: 250, height: 360}
 - {slug: the-power-of-self-compassion, zh: 自我关怀的力量, en: Self-Compassion, kinds: [book], topics: [psychology]}
+- slug: existential-psychotherapy
+  zh: 存在主义心理治疗
+  en: "Existential Psychotherapy"
+  kinds: [book]
+  topics: [psychology]
+- slug: good-entertainment
+  zh: 娱乐何为
+  en: "Good Entertainment"
+  kinds: [book]
+- slug: to-have-or-to-be
+  zh: 占有还是存在
+  en: "To Have or to Be?"
+  kinds: [book]
+  topics: [meaning]
+- slug: expulsion-of-the-other
+  zh: 他者的消失
+  en: "The Expulsion of the Other"
+  kinds: [book]
+- slug: zen-and-motorcycle-maintenance
+  zh: 禅与摩托车维修艺术
+  en: "Zen and the Art of Motorcycle Maintenance"
+  kinds: [book]
+  topics: [meaning]
+- slug: burnout-society
+  zh: 倦怠社会
+  en: "The Burnout Society"
+  kinds: [book]
+- slug: lifespan
+  zh: 长寿：当人类不再衰老
+  en: "Lifespan"
+  kinds: [book]
+- slug: the-stranger
+  zh: 局外人
+  en: "The Stranger"
+  kinds: [book]
+  topics: [meaning]
+- slug: sapiens
+  zh: 人类简史
+  en: "Sapiens"
+  kinds: [book]
+- slug: homo-deus
+  zh: 未来简史
+  en: "Homo Deus"
+  kinds: [book]
+- slug: guns-germs-and-steel
+  zh: 枪炮、病菌与钢铁
+  en: "Guns, Germs, and Steel"
+  kinds: [book]
+- slug: myth-of-sisyphus
+  zh: 西西弗神话
+  en: "The Myth of Sisyphus"
+  kinds: [book]
+  topics: [meaning]
+- slug: intimate-relationships
+  zh: 亲密关系
+  en: "Intimate Relationships"
+  kinds: [book]
+  topics: [love]
+- slug: confidence-gap
+  zh: 自信的陷阱
+  en: "The Confidence Gap"
+  kinds: [book]
+  topics: [psychology]
+- slug: breaking-negative-thinking-patterns
+  zh: 走出心理陷阱
+  en: "Breaking Negative Thinking Patterns"
+  kinds: [book]
+  topics: [psychology]
+- slug: reinventing-your-life-young
+  zh: 性格的陷阱
+  en: "Reinventing Your Life"
+  kinds: [book]
+  topics: [psychology]
+- slug: happiness-trap
+  zh: 幸福的陷阱
+  en: "The Happiness Trap"
+  kinds: [book]
+  topics: [psychology]
+- slug: mindful-self-compassion-workbook
+  zh: 静观自我关怀
+  en: "The Mindful Self-Compassion Workbook"
+  kinds: [book]
+  topics: [psychology]

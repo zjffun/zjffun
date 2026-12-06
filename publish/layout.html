@@ -18,6 +18,7 @@
     } catch {}
   </script>
   <link rel="stylesheet" href="/src/scss/index.scss">
+  <% if (page === 'entry' && dev) { %><link rel="stylesheet" href="/src/js/page-editor.css"><% } %>
   <script type="module" src="/src/js/index.js"></script>
   <%= analytics %>
 </head>

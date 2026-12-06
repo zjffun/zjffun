@@ -1,20 +1,12 @@
 description: ZJFFUN 的个人主页。这里有代码、动漫、读书、音乐，还有些做着玩的项目。
 lang: zh-CN
-mainHref: /index.html
-title: ZJFFUN // 搞事情
-heroTagline: 搞事情
-heroDescription: 关于我的点点滴滴。
 socialLabel: 社交账号
 socialTieba: 贴吧
 socialXiaohongshu: 小红书
 clickToComponent: 点击跳转到代码
 clickToComponentDesc: 在浏览器里点一下组件，直接跳到源码。默认打开 VS Code，也可以配置成 Cursor、WebStorm 或 GitHub。
-aacggRecommend: 我喜欢的动漫，排名不分先后？
-aacggRecommendDesc: 赛博朋克风格动漫游戏推荐页面
 blog: 博客
 blogDesc: 都 AI 时代了，谁还看技术博客啊？哦，我自己。
-github: GitHub
-githubDesc: 冒险、开心、慷慨、忠实坚强、助人为乐其实很容易，GitHub 使一切都没有问题
 vscodesm: VS Code 代码片段管理器
 vscodesmDesc: 在 VS Code 里创建和编辑代码片段。
 vscodeGoToFolder: VS Code 前往文件夹
@@ -32,25 +24,14 @@ aacggDesc: 收录有意思的动漫和游戏链接的画廊。
 mhxyDesc: 梦幻西游的攻略和小工具。
 zan: 攒
 zanDesc: 把看过的、读过的内容连同标签、链接、视频时间点和读书笔记一点一点攒下来。
-highlightsLabel: 精选入口
 highlightCode: GitHub
-highlightAnime: 动漫
 highlightBooks: 微信读书
 highlightMusic: 网易云音乐
-highlightCodeDetail: 只是直接跳转到 github
-highlightBooksDetail: 只是一个微信读书的书单
-highlightMusicDetail: 只是网易云音乐的主页
-feedLabel: 项目列表
 ongoingTitle: 进行中
-ongoingDetail: 列出要做的事
-ongoingHref: ./pages/ongoing.zh.html
-ongoingBack: 返回首页
-ongoingHome: ../index.zh.html
 ongoingItems:
-  - zjffun 首页改为博客
-  - "看动漫，为喜欢的动漫写博客（《秒速五厘米》《赛博朋克：边缘行者》《星之声》）"
-  - "看视频，为喜欢的视频写博客"
-  - "看书，为喜欢的书写博客（《秒速五厘米》）"
+  - 继续给喜欢的动漫写笔记
+  - 继续给喜欢的视频写笔记
+  - 继续给喜欢的书写笔记
   - 思考人生
 topicTitles:
   death: 死亡
@@ -59,11 +40,8 @@ topicTitles:
   meaning: 意义
   love: 爱
   psychology: 心理
-allModulesTitle: 全部
-languageLabel: 语言
 themeLabel: 主题
 darkTheme: 深色
-topicsLabel: 主题
 
 home: 首页
 all: 全部
@@ -75,7 +53,6 @@ openEntry: 打开作品页
 readNote: 读笔记
 gallery: 动漫推荐
 bookList: 书单
-written: 有笔记
 pending: 待写笔记
 sections: 站内索引
 other: 继续阅读
@@ -83,8 +60,7 @@ filter: 筛选作品
 allWorks: 全部作品
 noMatches: 没有符合条件的作品。
 original: 中文原文
-resource: 作品资料
 allTasks: 完整清单
 emptyTopic: 这个主题的第一篇笔记待写。
-kinds: {anime: 动漫, book: 书, note: 随笔}
+kinds: {anime: 动漫, book: 书, essay: 随笔}
 navLabel: 主导航

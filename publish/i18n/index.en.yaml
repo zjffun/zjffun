@@ -1,22 +1,12 @@
 description: ZJFFUN is my corner of the web for code, anime, books, music, and things I make just for fun.
 lang: en
-mainHref: /index.en.html
-title: ZJFFUN // JUST_FOR_FUN
-heroTagline: just for fun
-heroDescription: A little bit of everything that makes me, me.
 socialLabel: Social profiles
 socialTieba: Tieba
 socialXiaohongshu: rednote
 clickToComponent: Click to Component
 clickToComponentDesc: Click a component in the browser to jump to its source in VS Code. You can also set it up for Cursor, WebStorm, or GitHub.
-aacggRecommend: Anime I love, in no particular order?
-aacggRecommendDesc: Cyberpunk style Anime, Comic and Game recommend page.
-note: Note
-noteDesc: This problem took a long time, record it. WTF, it is recorded before. @_@
 blog: Blog
 blogDesc: Who still reads tech blogs in the age of AI?
-github: GitHub
-githubDesc: Big adventure, Tons of fun, A beautiful heart, Faithfull and strong, Sharing kindness It's an easy feat. And GitHub makes it all complete.
 vscodesm: VS Code Snippets Manager
 vscodesmDesc: Create and edit code snippets inside VS Code.
 vscodeGoToFolder: VS Code Go to Folder
@@ -34,25 +24,14 @@ aacggDesc: A little gallery of anime, comics, and game links.
 mhxyDesc: A collection of guides and tools for 梦幻西游.
 zan: Zan
 zanDesc: A tag-based notebook for what you watch and read.
-highlightsLabel: Featured links
 highlightCode: GitHub
-highlightAnime: Anime
 highlightBooks: WeRead
 highlightMusic: Music
-highlightCodeDetail: Just a direct link to GitHub
-highlightBooksDetail: Just a WeRead booklist
-highlightMusicDetail: Just my NetEase Cloud Music profile
-feedLabel: Projects
 ongoingTitle: In progress
-ongoingDetail: A list of things to do
-ongoingHref: ./pages/ongoing.html
-ongoingBack: Back to home
-ongoingHome: ../index.html
 ongoingItems:
-  - Make the zjffun homepage a blog
-  - "Watch anime and blog about the anime I love (5 Centimeters per Second, Cyberpunk: Edgerunners, Voices of a Distant Star)"
-  - "Watch videos and blog about the videos I love"
-  - "Read books and blog about the ones I love (5 Centimeters per Second)"
+  - Keep writing about anime I love
+  - Keep writing about videos I love
+  - Keep writing about books I love
   - Think about life
 topicTitles:
   death: Death
@@ -61,11 +40,8 @@ topicTitles:
   meaning: Meaning
   love: Love
   psychology: Psychology
-allModulesTitle: All modules
-languageLabel: Language
 themeLabel: Theme
 darkTheme: Dark
-topicsLabel: Topics
 
 home: Home
 all: All
@@ -77,7 +53,6 @@ openEntry: Open entry
 readNote: Read note
 gallery: Anime collection
 bookList: Reading list
-written: With notes
 pending: Note to come
 sections: Site index
 other: Keep reading
@@ -85,8 +60,7 @@ filter: Filter entries
 allWorks: All works
 noMatches: No entries match these filters.
 original: Written in Chinese
-resource: Film and book
 allTasks: Full list
 emptyTopic: The first note on this topic is still to come.
-kinds: {anime: Anime, book: Books, note: Essays}
+kinds: {anime: Anime, book: Books, essay: Essays}
 navLabel: Main navigation

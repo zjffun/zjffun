@@ -38,17 +38,25 @@ function updateInfo(source, file) {
 
 function loadLibrary(zh, t, items) {
   const images = new Map(items.filter(i => i.page).map(i => [path.basename(i.page, '.html'), '/acg/recommend/' + i.image]));
-  return YAML.parse(read('publish/library.yaml')).map(item => {
+  return libraryEntries().map(item => {
     const href = '/pages/' + item.slug + '.html';
     const source = read(href.slice(1));
     return {
       ...item, ...updateInfo(source, href), href, topics: item.topics || [],
       title: zh ? item.zh : item.en, summary: item.intro?.[zh ? 0 : 1] || '',
-      image: item.image || images.get(item.slug), poster: !item.image && images.has(item.slug),
+      image: item.image || item.cover?.src || images.get(item.slug),
+      poster: !item.image && !item.cover && images.has(item.slug),
       category: item.kinds.map(k => t.kinds[k]).join(' · '),
-      isNote: item.kinds.includes('note'),
     };
   }).sort((a,b) => (b.stamp ?? 0) - (a.stamp ?? 0));
+}
+
+function libraryEntries() {
+  return YAML.parse(read('publish/library.yaml'));
+}
+
+export function isLibraryPage(file) {
+  return libraryEntries().some(({ slug }) => file === 'pages/' + slug + '.html');
 }
 
 function galleryRows(items, entries) {
@@ -65,7 +73,7 @@ function galleryRows(items, entries) {
   }));
 }
 
-export function renderPage(html, pathname) {
+export function renderPage(html, pathname, dev = false) {
   let name = pathname.split('?')[0];
   if (name === '/') name = '/index.html';
   if (name === '/acg/recommend/index.html') name = '/acg/recommend/';
@@ -99,10 +107,10 @@ export function renderPage(html, pathname) {
     const parent = topic ? { href: topicUrl(topic), title: t.topicTitles[topic] }
       : entry.kinds.includes('anime') ? { href: routes.gallery, title: t.gallery } : { href: routes.all, title: t.all };
     const related = recent.filter(e => e !== entry && (
-      e.topics.some(k => entry.topics.includes(k)) || e.kinds.some(k => k !== 'note' && entry.kinds.includes(k))
+      e.topics.some(k => entry.topics.includes(k)) || e.kinds.some(k => entry.kinds.includes(k))
     )).slice(0, 2);
     const body = html.replace(/^\s*<!--[\s\S]*?-->\s*/, '');
-    detail = { entry, parent, related, body };
+    detail = { entry, parent, related, body, dev };
   }
   const ctx = { zh, t, title, description, page, active, alternate, routes, topics, topicUrl, entries, recent, ...detail };
   return render('layout', {

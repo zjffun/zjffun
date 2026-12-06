@@ -5,12 +5,11 @@
       <label><input type="radio" name="kind" value="<%- key %>" <%= key === 'all' ? 'checked' : '' %>><span><%- label %></span></label>
     <% } %>
   </div>
-  <label class="notes-only"><input type="checkbox" name="notes"><%- t.written %></label>
 </form>
 <ul class="entries">
-  <% for (const entry of entries) { %><li data-kinds="<%- entry.kinds.join(' ') %>" data-note="<%- entry.isNote %>">
+  <% for (const entry of entries) { %><li data-kinds="<%- entry.kinds.join(' ') %>">
     <a href="<%- entry.href %>"><span class="entry-text"><strong><%- entry.title %></strong><span class="meta"><%- entry.category %><% if (!zh && entry.updated) { %> · <%- t.original %><% } %></span></span>
-      <% if (entry.updated) { %><time datetime="<%- entry.updated %>"><%- entry.date %></time><% } else { %><small><%- t.pending %></small><% } %>
+      <% if (entry.updated) { %><time datetime="<%- entry.updated %>"><%- entry.date %></time><% } %>
     </a></li><% } %>
 </ul>
 <p class="no-matches" role="status" hidden><%- t.noMatches %></p>

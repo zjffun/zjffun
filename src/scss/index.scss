@@ -70,12 +70,30 @@ h2 { font-size: clamp(1.4rem, 3vw, 1.9rem); }
 .page--home { padding-top: clamp(24px, 3.7vw, 48px); }
 .section-head { gap: 16px; justify-content: space-between; }
 .text-link,.back,.read-next a { color: var(--accent); font-size: .9rem; }
+.reader-toolbar { display: flex; align-items: center; flex-wrap: wrap; gap: .4rem .8rem; margin-bottom: 18px; }
+.reader-toolbar .back { margin: 0; line-height: 1.35; }
+.reader-edit {
+  display: inline-flex; align-items: center; justify-content: center;
+  color: var(--accent); font-size: .85rem; line-height: 1.35; background: transparent;
+  border: 1px solid var(--line); border-radius: 3px; padding: .3rem .65rem;
+}
+.reader-edit:hover { background: var(--surface); border-color: var(--accent); }
+button.reader-edit { cursor: pointer; }
 .meta, .entries time, .entries small { color: var(--muted); font-size: .77rem; line-height: 1.6; font-variant-numeric: tabular-nums; }
 .meta { gap: 14px; flex-wrap: wrap; }
 .lead { margin-top: 24px; display: grid; grid-template-columns: 1.3fr 1fr; background: var(--surface); border-radius: 5px; overflow: hidden; }
 .lead-image { width: 100%; height: 100%; aspect-ratio: 16/9; object-fit: cover; }
 .lead--poster .lead-image { object-fit: contain; background: color-mix(in srgb, var(--fg) 6%, var(--surface)); }
+.lead--book {
+  --book-cover-width: clamp(140px, 16vw, 160px);
+  grid-template-columns: var(--book-cover-width) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(22px, 4vw, 48px);
+  padding: clamp(22px, 4vw, 36px);
+}
+.lead--book .lead-image { height: auto; aspect-ratio: auto; border-radius: 3px; }
 .lead-copy { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; padding: clamp(24px, 4vw, 54px); }
+.lead--book .lead-copy { padding: 0; overflow-wrap: anywhere; }
 .lead h2 { margin-block: 18px 12px; font-size: clamp(2rem, 4.8vw, 3.8rem); letter-spacing: -.025em; }
 .lead p,.recent-item p,.topic-grid p,.topic-note p,.project-desc,.muted { color: var(--muted); }
 .lead p { font-size: 1rem; }
@@ -97,7 +115,7 @@ h2 { font-size: clamp(1.4rem, 3vw, 1.9rem); }
 .tasks li::marker,.reading-list li::marker { color: var(--muted); }
 .footer { padding-block: 16px 30px; }
 .footer .social { padding-top: 0; }
-.filters,.kind-picker,.notes-only { display: flex; align-items: center; }
+.filters,.kind-picker { display: flex; align-items: center; }
 .filters { gap: 12px; justify-content: space-between; margin-block: 28px 12px; flex-wrap: wrap; }
 .kind-picker { gap: 4px; flex-wrap: wrap; }
 .kind-picker label { position: relative; }
@@ -105,7 +123,6 @@ h2 { font-size: clamp(1.4rem, 3vw, 1.9rem); }
 .kind-picker span { background: none; cursor: pointer; }
 .kind-picker input:checked + span { background: var(--fg); color: var(--paper); }
 .kind-picker input:focus-visible + span { outline: 2px solid var(--accent); outline-offset: 2px; }
-.notes-only { gap: 6px; font-size: .9rem; cursor: pointer; }
 .entries,.projects,.personal-note__videos { list-style: none; padding: 0; }
 .entries a { padding: 12px 0; display: flex; justify-content: space-between; align-items: center; gap: 16px; }
 .entry-text { display: grid; gap: 2px; }
@@ -124,6 +141,7 @@ h2 { font-size: clamp(1.4rem, 3vw, 1.9rem); }
 .small-heading { font: 600 .91rem/1.45 system-ui, sans-serif; color: var(--muted); }
 .reader { max-width: 680px; margin-inline: auto; }
 .reader h1 { margin: 8px 0 26px; }
+.reader-cover { display: block; width: clamp(112px, 24vw, 160px); height: auto; margin-bottom: 24px; border-radius: 3px; }
 .prose { font-size: 1.04rem; line-height: 1.95; overflow-wrap: anywhere; }
 .prose article + article,.prose section { margin-top: 30px; }
 .prose h2 { font-size: 1.38rem; margin-bottom: 12px; }
@@ -151,6 +169,14 @@ h2 { font-size: clamp(1.4rem, 3vw, 1.9rem); }
   .lead-image { max-height: 40vh; }
   .lead-copy { padding: 20px 22px 24px; }
   .lead h2 { margin-block: 10px 8px; }
+  .lead--book {
+    --book-cover-width: clamp(84px, 24vw, 100px);
+    grid-template-columns: var(--book-cover-width) minmax(0, 1fr);
+    gap: 16px;
+    padding: 16px;
+  }
+  .lead--book .lead-image { max-height: none; }
+  .lead--book h2 { font-size: clamp(1.35rem, 5vw, 2rem); }
   .action { margin-top: 14px; }
   .recent-list { grid-template-columns: 1fr; gap: 16px; }
   .recent-item img { width: 54px; }

@@ -1,13 +1,13 @@
 <section aria-labelledby="recent">
   <div class="section-head"><h1 id="recent"><%- t.recent %></h1><a class="text-link" href="<%- routes.all %>"><%- t.browseAll %> →</a></div>
   <% if (recent.length) { const lead = recent[0]; %>
-    <a class="lead <%= lead.image ? (lead.poster ? 'lead--poster' : '') : 'lead--text' %>" href="<%- lead.href %>">
-      <% if (lead.image) { %><img class="lead-image" src="<%- lead.image %>" alt="" fetchpriority="high"><% } %>
+    <a class="lead <%= lead.cover ? 'lead--book' : lead.poster ? 'lead--poster' : lead.image ? '' : 'lead--text' %>" href="<%- lead.href %>">
+      <% if (lead.image) { %><img class="lead-image" src="<%- lead.image %>" alt="" fetchpriority="high" <% if (lead.cover) { %>width="<%- lead.cover.width %>" height="<%- lead.cover.height %>"<% } %>><% } %>
       <div class="lead-copy">
         <div class="meta"><span><%- lead.category %><% if (!zh) { %> · <%- t.original %><% } %></span><time datetime="<%- lead.updated %>"><%- lead.date %></time></div>
         <h2><%- lead.title %></h2>
         <p><%- lead.summary %></p>
-        <span class="action"><%- lead.isNote ? t.readNote : t.openEntry %> <span aria-hidden="true">→</span></span>
+        <span class="action"><%- t.openEntry %> <span aria-hidden="true">→</span></span>
       </div>
     </a>
     <div class="recent-list">

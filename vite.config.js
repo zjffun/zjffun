@@ -1,13 +1,15 @@
 import { defineConfig } from 'vite';
 import { fileURLToPath } from 'node:url';
 import { pageInputs, renderPage } from './publish/site.js';
+import { registerPageEditor } from './publish/dev-page-editor.js';
 
 export default defineConfig({
   resolve: { alias: { '@': fileURLToPath(new URL('./src', import.meta.url)) } },
   plugins: [{
     name: 'site-pages',
-    transformIndexHtml: { order: 'pre', handler: (html, ctx) => renderPage(html, ctx.path) },
+    transformIndexHtml: { order: 'pre', handler: (html, ctx) => renderPage(html, ctx.path, Boolean(ctx.server)) },
     configureServer(server) {
+      registerPageEditor(server);
       server.watcher.on('change', file => {
         if (file.includes('/publish/') || file.includes('/pages/') || file.endsWith('/recommend/items.json')) {
           server.ws.send({ type: 'full-reload', path: '*' });
