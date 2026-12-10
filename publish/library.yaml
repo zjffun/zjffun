@@ -15,6 +15,9 @@
   zh: 秒速5厘米
   en: 5 Centimeters per Second
   kinds: [anime, book]
+  intro:
+    - 新海诚的动画电影与同名小说，讲距离和时间如何让人渐行渐远。
+    - Makoto Shinkai’s animated film and its novel adaptation follow two people drifting apart over time.
 - slug: little-witch-academia
   zh: 小魔女学园
   en: Little Witch Academia
@@ -44,7 +47,24 @@
 - {slug: the-agony-of-eros, zh: 爱欲之死, en: The Agony of Eros, kinds: [book], topics: [love]}
 - {slug: why-love-hurts, zh: 爱，为什么痛？, en: Why Love Hurts, kinds: [book], topics: [love]}
 - {slug: the-love-trap, zh: 爱的陷阱, en: ACT with Love, kinds: [book], topics: [love]}
-- {slug: the-end-of-love, zh: 爱的终结, en: The End of Love, kinds: [book], topics: [love]}
+- slug: the-end-of-love
+  zh: 爱的终结
+  en: The End of Love
+  kinds: [book]
+  topics: [love]
+  intro:
+    - 伊娃·易洛思从社会学角度看现代亲密关系如何开始、变得难以定义，又如何结束。
+    - Eva Illouz looks at how modern relationships begin, grow hard to define, and end.
+  cover: {src: /covers/the-end-of-love.webp, width: 250, height: 362}
+- slug: how-to-not-die-alone
+  zh: 如何避免孤独终老
+  en: How to Not Die Alone
+  kinds: [book]
+  topics: [love]
+  intro:
+    - 洛根·尤里用行为科学解释约会时容易踩的坑，以及如何做出更适合自己的选择。
+    - Logan Ury uses behavioral science to explain common dating pitfalls and how to make choices that work for you.
+  cover: {src: /covers/how-to-not-die-alone.webp, width: 250, height: 360}
 - {slug: madame-bovary, zh: 包法利夫人, en: Madame Bovary, kinds: [book], topics: [love]}
 - {slug: the-evolution-of-love, zh: 爱的进化论, en: The Course of Love, kinds: [book], topics: [love]}
 - slug: reinventing-your-life
