@@ -92,6 +92,10 @@
   zh: 他者的消失
   en: "The Expulsion of the Other"
   kinds: [book]
+  intro:
+    - 韩炳哲谈人们如何越来越习惯和相似的人打交道，又如何失去遇见不同之人的机会。
+    - Byung-Chul Han asks how a world that favors sameness makes it harder to encounter people who are different from us.
+  cover: {src: /covers/expulsion-of-the-other.webp, width: 250, height: 360}
 - slug: zen-and-motorcycle-maintenance
   zh: 禅与摩托车维修艺术
   en: "Zen and the Art of Motorcycle Maintenance"
@@ -101,6 +105,19 @@
   zh: 倦怠社会
   en: "The Burnout Society"
   kinds: [book]
+  intro:
+    - 韩炳哲谈追求绩效的社会如何让人不断给自己加压，最后走向倦怠。
+    - Byung-Chul Han explores how a culture of achievement drives people to push themselves to the point of burnout.
+  cover: {src: /covers/burnout-society.webp, width: 250, height: 360}
+- slug: vita-contemplativa
+  zh: 沉思的生活，或无所事事
+  en: "Vita Contemplativa: In Praise of Inactivity"
+  kinds: [book]
+  topics: [meaning]
+  intro:
+    - 韩炳哲谈无所事事的价值，以及为什么生活需要留一点时间给沉思。
+    - Byung-Chul Han makes a case for doing nothing and leaving time for contemplation.
+  cover: {src: /covers/vita-contemplativa.webp, width: 250, height: 353}
 - slug: lifespan
   zh: 长寿：当人类不再衰老
   en: "Lifespan"

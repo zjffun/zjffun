@@ -7,6 +7,7 @@ ZJFFUN 是双语个人主页，收录代码、动漫、读书、音乐和个人�
 - 首页结构在 `publish/index.html`，中英文文案分别在 `publish/i18n/index.zh-CN.yaml` 和 `publish/i18n/index.en.yaml`，首页样式在 `src/scss/index.scss`。
 - 首页共用模板，英文为 `/index.html`，中文为 `/index.zh.html`。改文案时同步检查两份翻译。
 - 作品和随笔正文统一放在 `pages/<slug>.html`，在 `publish/library.yaml` 登记标题、分类、摘要和主题。「全部」、主题书单和相关推荐共用这份目录。
+- 新增作品、随笔或读书笔记时，在目录的 `intro` 中补上一句中文和一句英文简介。已有简介时，核对它是否仍贴合内容。
 - 正文有实质更新时，在首行写 `<!-- updated: 2026-12-05 11:13 -->`，默认北京时间，历史文章可只填日期。首页展示最近更新的四篇，同一时间沿用目录顺序。待写书目不填 `updated`，样式调整和文件移动不改日期。
 - 共用布局在 `publish/layout.html`。动漫书架的数据在 `public/acg/recommend/items.json`。
 
