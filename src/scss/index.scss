@@ -142,6 +142,12 @@ button.reader-edit { cursor: pointer; }
 .reader h1 { margin: 8px 0 26px; }
 .reader-cover { display: block; width: clamp(112px, 24vw, 160px); height: auto; margin-bottom: 24px; border-radius: 3px; }
 .prose { font-size: 1.04rem; line-height: 1.95; overflow-wrap: anywhere; }
+.annual-report-cover {
+  width: 100%; height: auto; aspect-ratio: 2.35; object-fit: cover;
+  margin-block-end: clamp(18px, 4vw, 26px); border-radius: 3px;
+}
+.annual-report-list { margin-block: 16px; padding-inline-start: 1.65em; }
+.annual-report-list li + li { margin-block-start: 8px; }
 .prose article + article,.prose section { margin-top: 30px; }
 .prose p + article { margin-block-start: clamp(22px, 4vw, 30px); }
 .prose h2 { font-size: 1.38rem; margin-block-end: 10px; }

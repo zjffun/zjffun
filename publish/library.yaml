@@ -1,4 +1,12 @@
 # Entries with the same update date are listed in editorial order, newest first.
+- slug: 2026-annual-report
+  zh: 2026 年度报告
+  en: 2026 Annual Report
+  kinds: [essay]
+  intro:
+    - 写写 AI 改变工作的这一年，以及生活感想。
+    - A few thoughts on how AI changed my work this year and what life was like along the way.
+  image: /covers/2026-annual-report.webp
 - slug: cross-road
   zh: 十字路口
   en: Cross Road
