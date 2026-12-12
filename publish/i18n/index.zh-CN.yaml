@@ -62,5 +62,5 @@ noMatches: 没有符合条件的作品。
 original: 中文原文
 allTasks: 完整清单
 emptyTopic: 这个主题的第一篇笔记待写。
-kinds: {anime: 动漫, book: 书, essay: 随笔}
+kinds: {anime: 动漫, tv: 剧集, book: 书, essay: 随笔}
 navLabel: 主导航

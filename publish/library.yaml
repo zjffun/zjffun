@@ -73,7 +73,24 @@
     - 洛根·尤里用行为科学解释约会时容易踩的坑，以及如何做出更适合自己的选择。
     - Logan Ury uses behavioral science to explain common dating pitfalls and how to make choices that work for you.
   cover: {src: /covers/how-to-not-die-alone.webp, width: 250, height: 360}
-- {slug: madame-bovary, zh: 包法利夫人, en: Madame Bovary, kinds: [book], topics: [love]}
+- slug: madame-bovary
+  zh: 包法利夫人
+  en: Madame Bovary
+  kinds: [book]
+  topics: [love]
+  intro:
+    - 读福楼拜的小说，想到错位的爱和上瘾。
+    - Reading Flaubert’s novel got me thinking about misplaced affection and addiction.
+  cover: {src: /covers/madame-bovary.webp, width: 250, height: 360}
+- slug: dopesick
+  zh: 成瘾剂量
+  en: Dopesick
+  kinds: [tv]
+  intro:
+    - 一部讲述美国阿片类药物危机的迷你剧，从制药公司讲到受影响的小镇。
+    - A miniseries about the U.S. opioid crisis, from pharmaceutical boardrooms to a mining town caught up in it.
+  cover: {src: /covers/dopesick.webp, width: 400, height: 500}
+  # Poster from Disney+ UK Press.
 - {slug: the-evolution-of-love, zh: 爱的进化论, en: The Course of Love, kinds: [book], topics: [love]}
 - slug: reinventing-your-life
   zh: 生活的陷阱

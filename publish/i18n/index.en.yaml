@@ -62,5 +62,5 @@ noMatches: No entries match these filters.
 original: Written in Chinese
 allTasks: Full list
 emptyTopic: The first note on this topic is still to come.
-kinds: {anime: Anime, book: Books, essay: Essays}
+kinds: {anime: Anime, tv: TV series, book: Books, essay: Essays}
 navLabel: Main navigation
