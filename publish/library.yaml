@@ -59,6 +59,15 @@
 - {slug: escape-from-freedom, zh: 逃避自由, en: Escape from Freedom, kinds: [book], topics: [freedom]}
 - {slug: fight-club, zh: 搏击俱乐部, en: Fight Club, kinds: [book], topics: [meaning]}
 - {slug: siddhartha, zh: 悉达多, en: Siddhartha, kinds: [book], topics: [meaning]}
+- slug: steppenwolf
+  zh: 荒原狼
+  en: Steppenwolf
+  kinds: [book]
+  topics: [meaning]
+  intro:
+    - 读过《悉达多》之后，跟着同事的推荐开始读黑塞的《荒原狼》。
+    - After reading Siddhartha, I picked up Hesse’s Steppenwolf on a colleague’s recommendation.
+  cover: {src: /covers/steppenwolf.webp, width: 250, height: 357}
 - {slug: the-art-of-loving, zh: 爱的艺术, en: The Art of Loving, kinds: [book], topics: [love]}
 - {slug: the-agony-of-eros, zh: 爱欲之死, en: The Agony of Eros, kinds: [book], topics: [love]}
 - {slug: why-love-hurts, zh: 爱，为什么痛？, en: Why Love Hurts, kinds: [book], topics: [love]}
@@ -134,6 +143,10 @@
   en: "Zen and the Art of Motorcycle Maintenance"
   kinds: [book]
   topics: [meaning]
+  intro:
+    - 波西格从一次摩托车旅行和沿途的维修讲起，追问什么是「良质」。
+    - Robert M. Pirsig uses a motorcycle road trip and the work of keeping the bike running to ask what Quality means.
+  cover: {src: /covers/zen-and-motorcycle-maintenance.webp, width: 250, height: 343}
 - slug: burnout-society
   zh: 倦怠社会
   en: "The Burnout Society"
