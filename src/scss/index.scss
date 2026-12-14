@@ -155,6 +155,51 @@ button.reader-edit { cursor: pointer; }
 .prose blockquote + blockquote { margin-block-start: 12px; }
 .prose a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
 .prose blockquote { border-inline-start: 2px solid var(--accent); padding-inline-start: clamp(12px, 3vw, 18px); }
+.pbdb-article {
+  section + section { margin-block-start: 42px; }
+  h3 { margin-block: 30px 10px; font-size: 1.16rem; }
+  h4,h5 { margin-block: 22px 8px; font-size: 1rem; line-height: 1.5; }
+  ul { padding-inline-start: 1.4em; }
+  section ul { margin-block: 12px; }
+  li + li { margin-block-start: 4px; }
+  figure { margin: 20px 0; }
+  figure img,video { display: block; max-width: 100%; height: auto; border-radius: 3px; }
+  figcaption { margin-block-start: 6px; color: var(--muted); font-size: .86rem; line-height: 1.6; }
+  .pbdb-toc {
+    padding-block: 10px;
+    border-block: 1px solid var(--line);
+    ul { display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 0; list-style: none; font-size: .92rem; }
+    li { margin: 0; }
+    a { display: inline-block; padding-block: 4px; }
+  }
+  .pbdb-comparison {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 205px), 1fr));
+    align-items: start;
+    gap: 16px;
+    margin-block: 20px;
+    figure { margin: 0; }
+  }
+  .pbdb-notes {
+    margin-block: 16px;
+    padding: 0 12px;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    summary { padding-block: 8px; color: var(--accent); cursor: pointer; }
+    &[open] { padding-block-end: 12px; }
+  }
+  .pbdb-table {
+    margin-block: 12px 20px;
+    overflow-x: auto;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    table { width: 100%; border-collapse: collapse; font-size: .9rem; line-height: 1.55; }
+    th,td { padding: 8px 12px; border-block-end: 1px solid var(--line); text-align: start; white-space: nowrap; }
+    th { background: var(--surface); }
+    th:first-child { position: sticky; inset-inline-start: 0; border-inline-end: 1px solid var(--line); }
+    tr:last-child > * { border-block-end: 0; }
+  }
+}
 .read-next { display: grid; justify-items: start; gap: 8px; }
 .personal-note__videos { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,250px),1fr)); gap: 20px; }
 .personal-note__videos a { display: block; margin-top: 3px; font-size: .9rem; }

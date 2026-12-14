@@ -1,4 +1,12 @@
 # Entries with the same update date are listed in editorial order, newest first.
+- slug: pbdb-navigator
+  zh: 在地图上找古生物
+  en: Finding Fossils on the Map
+  kinds: [essay]
+  intro:
+    - 看完一支古生物视频，想起以前做过的分享。打开 PBDB，从侏罗纪的恐龙化石记录开始逛。
+    - A video about prehistoric life reminded me of an old talk, so I opened PBDB Navigator and started with Jurassic dinosaur fossils.
+  image: /pbdb/navigator.webp
 - slug: 2026-annual-report
   zh: 2026 年度报告
   en: 2026 Annual Report

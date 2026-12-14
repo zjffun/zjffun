@@ -21,7 +21,7 @@ languageLink?.addEventListener('click', () => {
   try { localStorage.setItem('langCode', languageLink.dataset.lang); } catch {}
 });
 
-for (const link of document.querySelectorAll('.reader > .prose a[href]')) {
+for (const link of document.querySelectorAll('.reader > .prose a[href]:not([href^="#"])')) {
   link.target = '_blank';
   link.relList.add('noopener');
 }
