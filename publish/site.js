@@ -60,17 +60,13 @@ export function isLibraryPage(file) {
 }
 
 function galleryRows(items, entries) {
-  return items.map(item => ({
-    ...item, image: '/acg/recommend/' + item.image,
-    entry: entries.find(e => item.page?.endsWith('/' + e.slug + '.html')),
-    sources: Object.entries(item.links || {}).flatMap(([key, links]) => {
-      const list = Array.isArray(links) ? links : [links];
-      return list.filter(Boolean).map((link, i) => ({
-        url: link.url || link,
-        label: link.label || (key === 'bangumi' ? 'Bangumi' : 'Mikan') + (list.length > 1 ? ' ' + (i + 1) : ''),
-      }));
-    }),
-  }));
+  const byHref = new Map(entries.map(entry => [entry.href, entry]));
+  return items.map(item => {
+    const href = path.posix.resolve('/acg/recommend', item.page);
+    const entry = byHref.get(href);
+    if (!entry) throw new Error('Missing library entry for ' + href);
+    return { href, title: entry.title, image: '/acg/recommend/' + item.image };
+  });
 }
 
 export function renderPage(html, pathname, dev = false) {

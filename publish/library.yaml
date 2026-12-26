@@ -168,6 +168,14 @@
   zh: 长寿：当人类不再衰老
   en: "Lifespan"
   kinds: [book]
+- slug: why-we-sleep
+  zh: 我们为什么要睡觉？
+  en: Why We Sleep
+  kinds: [book]
+  intro:
+    - 读马修·沃克的《我们为什么要睡觉？》，我开始琢磨睡觉算不算爱好。
+    - Matthew Walker’s Why We Sleep got me wondering whether sleeping counts as a hobby.
+  cover: {src: /covers/why-we-sleep.webp, width: 250, height: 360}
 - slug: the-stranger
   zh: 局外人
   en: "The Stranger"
@@ -220,3 +228,275 @@
   en: "The Mindful Self-Compassion Workbook"
   kinds: [book]
   topics: [psychology]
+
+# Other works from the anime recommendation shelf.
+- slug: gurren-lagann
+  zh: "天元突破 红莲螺岩"
+  en: "Gurren Lagann"
+  kinds: [anime]
+  intro: ["少年西蒙从地下村落出发，驾驶红莲螺岩冲向地面。", "Simon leaves an underground village and drills his way toward the surface."]
+- slug: kill-la-kill
+  zh: "斩服少女"
+  en: "Kill la Kill"
+  kinds: [anime]
+  intro: ["缠流子带着半把剪刀来到本能字学园，追查父亲遇害的真相。", "Ryuko arrives at Honnouji Academy with half a pair of scissors and questions about her father's death."]
+- slug: darling-in-the-franxx
+  zh: "DARLING in the FRANXX"
+  en: "DARLING in the FRANXX"
+  kinds: [anime]
+  intro: ["少年广遇见代号 02 的零二，两人搭档驾驶机甲 Franxx。", "Hiro meets Zero Two, and the two become partners in the cockpit of a Franxx."]
+- slug: fire-punch
+  zh: "炎拳"
+  en: "Fire Punch"
+  kinds: [book]
+  intro: ["在冰封的世界里，阿格尼带着永不熄灭的火焰踏上旅途。", "In a frozen world, Agni sets out carrying flames that never go out."]
+- slug: goodbye-eri
+  zh: "再见绘梨"
+  en: "Goodbye, Eri"
+  kinds: [book]
+  intro: ["藤本树用几段拍摄与剪辑的故事，模糊了记忆和虚构的边界。", "Tatsuki Fujimoto blurs memory and fiction through the films his characters make."]
+- slug: look-back
+  zh: "蓦然回首"
+  en: "Look Back"
+  kinds: [anime]
+  intro: ["两个喜欢画漫画的女孩相遇，一起走上创作的路。", "Two girls who love drawing manga meet and begin making it together."]
+- slug: chainsaw-man
+  zh: "电锯人"
+  en: "Chainsaw Man"
+  kinds: [anime]
+  intro: ["电次和波奇塔成为一体，开始以电锯人的身份猎杀恶魔。", "Denji and Pochita become one, and Denji starts hunting devils as Chainsaw Man."]
+- slug: from-the-new-world
+  zh: "来自新世界"
+  en: "From the New World"
+  kinds: [anime]
+  intro: ["几个拥有念动力的孩子逐渐发现，平静的村落藏着怎样的过去。", "Children with psychic powers slowly uncover the past of their quiet village."]
+- slug: jojos-bizarre-adventure
+  zh: "JOJO的奇妙冒险"
+  en: "JoJo’s Bizarre Adventure"
+  kinds: [anime]
+  intro: ["从乔纳森与迪奥的相遇开始，乔斯达家族的冒险一代代延续。", "Jonathan's encounter with Dio begins a family adventure that spans generations."]
+- slug: daily-lives-of-high-school-boys
+  zh: "男子高中生的日常"
+  en: "Daily Lives of High School Boys"
+  kinds: [anime]
+  intro: ["几个男高中生把平淡的放学时光过成了短喜剧。", "A group of high school boys turn ordinary afternoons into short comedies."]
+- slug: nichijou
+  zh: "日常"
+  en: "Nichijou"
+  kinds: [anime]
+  intro: ["学校、家里和街头的小事，每一件都能突然变得很离谱。", "Small moments at school and at home spiral into absurd comedy."]
+- slug: dropkick-on-my-devil
+  zh: "小邪神飞踢"
+  en: "Dropkick on My Devil!"
+  kinds: [anime]
+  intro: ["被召唤到人间的邪神酱和百合铃开始了吵吵闹闹的同居生活。", "A demon summoned to Earth ends up in a chaotic house share with Yurine."]
+- slug: the-demon-girl-next-door
+  zh: "街角魔族"
+  en: "The Demon Girl Next Door"
+  kinds: [anime]
+  intro: ["夏美子觉醒成魔族，偏偏和自己该打倒的魔法少女离得很近。", "Shamiko awakens as a demon and gets to know the magical girl she is supposed to defeat."]
+- slug: frieren
+  zh: "葬送的芙莉莲"
+  en: "Frieren: Beyond Journey’s End"
+  kinds: [anime]
+  intro: ["打倒魔王之后，精灵魔法使芙莉莲重新踏上旅程，慢慢理解过去的伙伴。", "After the Demon King falls, the elf mage Frieren travels again and comes to understand her former companions."]
+- slug: angel-beats
+  zh: "Angel Beats!"
+  en: "Angel Beats!"
+  kinds: [anime]
+  intro: ["一群少年在死后的学校相遇，慢慢说起各自放不下的事。", "Students meet in an afterlife school and come to terms with what they left behind."]
+- slug: dead-leaves
+  zh: "落叶"
+  en: "Dead Leaves"
+  kinds: [anime]
+  intro: ["两个记不起过去的伙伴被关进月球监狱，随即闹出一场大逃亡。", "Two amnesiac partners land in a lunar prison and set off a riotous jailbreak."]
+- slug: madoka-magica
+  zh: "魔法少女小圆"
+  en: "Puella Magi Madoka Magica"
+  kinds: [anime]
+  intro: ["一个愿望换来成为魔法少女的机会，小圆也因此看见了这份契约的代价。", "A wish offers Madoka the chance to become a magical girl, at a cost she has yet to understand."]
+- slug: land-of-the-lustrous
+  zh: "宝石之国"
+  en: "Land of the Lustrous"
+  kinds: [anime]
+  intro: ["宝石人磷叶石想为同伴出一份力，却在寻找自己位置的过程中不断改变。", "Phosphophyllite wants to help the other gems and keeps changing while looking for a place among them."]
+- slug: kinos-journey
+  zh: "奇诺之旅"
+  en: "Kino’s Journey"
+  kinds: [anime]
+  intro: ["奇诺骑着会说话的摩托去往不同国家，每处通常只停三天。", "Kino travels between countries on a talking motorcycle, usually staying only three days."]
+- slug: girls-last-tour
+  zh: "少女终末旅行"
+  en: "Girls’ Last Tour"
+  kinds: [anime]
+  intro: ["千户和尤莉在空荡荡的城市里寻找食物、燃料和去路。", "Chito and Yuuri look for food, fuel, and a way forward in an empty city."]
+- slug: wandering-witch
+  zh: "魔女之旅"
+  en: "Wandering Witch: The Journey of Elaina"
+  kinds: [anime]
+  intro: ["魔女伊蕾娜旅行途中碰到形形色色的人，留下一个个有长有短的故事。", "The wandering witch Elaina meets all sorts of people and collects stories along the way."]
+- slug: the-garden-of-sinners
+  zh: "空之境界"
+  en: "The Garden of Sinners"
+  kinds: [anime]
+  intro: ["两仪式卷入一系列怪异事件，故事也逐渐揭开她和黑桐干也的过去。", "A series of strange cases gradually reveals the past of Shiki Ryogi and Mikiya Kokutou."]
+- slug: rewrite
+  zh: "Rewrite"
+  en: "Rewrite"
+  kinds: [anime]
+  intro: ["天王寺瑚太朗和同伴在风祭市调查怪事，发现这座城市背后的秘密。", "Kotaro and his friends investigate strange events in Kazamatsuri and uncover the city's secrets."]
+- slug: panty-and-stocking
+  zh: "吊带袜天使"
+  en: "Panty & Stocking with Garterbelt"
+  kinds: [anime]
+  intro: ["两个被派到人间的天使在数据城驱鬼，把任务做成一场闹剧。", "Two angels hunt ghosts in Daten City and turn every assignment into a farce."]
+- slug: fx-fighter-kurumi
+  zh: "FX战士久留美"
+  en: "FX Fighter Kurumi"
+  kinds: [book]
+  intro: ["久留美走进外汇交易的世界，盯着汇率涨跌，也看着风险一步步放大。", "Kurumi takes up foreign exchange trading and watches the risks grow with every swing."]
+- slug: ruri-rocks
+  zh: "琉璃的宝石"
+  en: "Ruri Rocks"
+  kinds: [anime]
+  intro: ["琉璃从喜欢闪闪发光的石头开始，跟着凪认识矿物和野外采集。", "Ruri's love of shiny stones leads her to study minerals and collect them in the field with Nagi."]
+- slug: lucky-star
+  zh: "幸运星"
+  en: "Lucky Star"
+  kinds: [anime]
+  intro: ["泉此方和朋友们聊吃法、游戏和学校生活，把小事聊个没完。", "Konata and her friends find endless things to say about food, games, and school."]
+- slug: gintama
+  zh: "银魂"
+  en: "Gintama"
+  kinds: [anime]
+  intro: ["外星人来到江户以后，银时和万事屋伙伴靠接各种奇怪委托过日子。", "After aliens arrive in Edo, Gintoki and his Odd Jobs crew scrape by on strange commissions."]
+- slug: ai-mai-mi
+  zh: "漫研部"
+  en: "Ai Mai Mi"
+  kinds: [anime]
+  intro: ["漫画研究部几位成员的校园日常，经常从画漫画拐到荒诞闹剧。", "The manga club's school life regularly veers from drawing comics into absurd mayhem."]
+- slug: code-geass
+  zh: "反叛的鲁路修"
+  en: "Code Geass: Lelouch of the Rebellion"
+  kinds: [anime]
+  intro: ["鲁路修获得 Geass，以 Zero 的身份组织反抗。", "Lelouch gains Geass and leads a rebellion under the name Zero."]
+- slug: ashita-no-joe
+  zh: "明日之丈"
+  en: "Tomorrow’s Joe"
+  kinds: [anime]
+  intro: ["矢吹丈遇到拳击教练丹下段平，逐渐把拳台当成自己的去处。", "Joe Yabuki meets coach Danpei Tange and gradually finds his place in the boxing ring."]
+- slug: guilty-crown
+  zh: "罪恶王冠"
+  en: "Guilty Crown"
+  kinds: [anime]
+  intro: ["樱满集因与楪祈相遇，卷入反抗组织和统治者的冲突。", "Shu's encounter with Inori draws him into a conflict between a resistance group and the ruling authority."]
+- slug: the-future-diary
+  zh: "未来日记"
+  en: "The Future Diary"
+  kinds: [anime]
+  intro: ["一部能预知未来的手机日记，把雪辉拉进了十二人的生存游戏。", "A diary that predicts the future pulls Yukiteru into a twelve-player survival game."]
+- slug: konosuba
+  zh: "为美好的世界献上祝福"
+  en: "KonoSuba"
+  kinds: [anime]
+  intro: ["和真到了异世界，和阿库娅、惠惠、达克妮斯组成了一支总在出岔子的队伍。", "Kazuma lands in another world and forms a party that rarely gets anything right."]
+- slug: baka-and-test
+  zh: "笨蛋，测验，召唤兽"
+  en: "Baka and Test: Summon the Beasts"
+  kinds: [anime]
+  intro: ["在一所按成绩分班的学校，F 班靠召唤兽向其他班发起挑战。", "At a school divided by grades, Class F challenges the other classes using summoned avatars."]
+- slug: planetarian
+  zh: "星之梦"
+  en: "Planetarian"
+  kinds: [anime]
+  intro: ["废墟里的星象馆还亮着灯，机器人梦美仍等着客人来看星星。", "In a ruined city, the robot Yumemi still waits to show visitors the stars."]
+- slug: celestial-method
+  zh: "天体的秩序"
+  en: "Celestial Method"
+  kinds: [anime]
+  intro: ["乃乃香回到故乡，天上的圆盘和旧日朋友让她重新想起儿时的愿望。", "Nonoka returns home, where a disc in the sky and old friends bring back a childhood wish."]
+- slug: hinamatsuri
+  zh: "黑社会的超能力女儿"
+  en: "Hinamatsuri"
+  kinds: [anime]
+  intro: ["黑道成员新田意外收留了会用超能力的雏，两个人的日常从此乱了套。", "A yakuza named Nitta unexpectedly takes in a girl with psychic powers, upending both their lives."]
+- slug: non-non-biyori
+  zh: "悠哉日常大王"
+  en: "Non Non Biyori"
+  kinds: [anime]
+  intro: ["乡下学校只有几个学生，莲华和朋友们慢慢过着四季。", "Renge and her friends pass the seasons in a rural village with a tiny school."]
+- slug: dr-stone
+  zh: "石纪元"
+  en: "Dr. STONE"
+  kinds: [anime]
+  intro: ["人类集体石化之后，千空从头做实验，试着把文明重新建起来。", "After humanity turns to stone, Senku starts experimenting to rebuild civilization."]
+- slug: a-certain-magical-index
+  zh: "魔法禁书目录"
+  en: "A Certain Magical Index"
+  kinds: [anime]
+  intro: ["学园都市里的上条当麻遇见茵蒂克丝，从此被卷入魔法与超能力的纷争。", "Touma meets Index in Academy City and gets caught between magic and psychic powers."]
+- slug: shakugan-no-shana
+  zh: "灼眼的夏娜"
+  en: "Shakugan no Shana"
+  kinds: [anime]
+  intro: ["坂井悠二遇见炎发灼眼的夏娜，也第一次看见日常世界背后的战斗。", "Yuji meets the flame-haired Shana and discovers the battles hidden behind everyday life."]
+- slug: carnival-phantasm
+  zh: "幻想嘉年华"
+  en: "Carnival Phantasm"
+  kinds: [anime]
+  intro: ["《月姬》和《Fate》的角色凑在一起，把熟悉的设定拿来做喜剧。", "Characters from Tsukihime and Fate meet in a comedy that plays with their familiar stories."]
+- slug: touhou-memories-of-phantasm
+  zh: "幻想万华镜"
+  en: "Touhou: Memories of Phantasm"
+  kinds: [anime]
+  intro: ["以《东方 Project》的幻想乡为舞台的同人动画。", "A fan-made anime set in Gensokyo, the world of Touhou Project."]
+- slug: kaginado
+  zh: "键等"
+  en: "Kaginado"
+  kinds: [anime]
+  intro: ["Key 旗下不同作品的角色聚到同一所学校，过起短篇喜剧里的日常。", "Characters from different Key titles come together at one school in a short-form comedy."]
+- slug: ninja-slayer
+  zh: "忍者杀手"
+  en: "Ninja Slayer From Animation"
+  kinds: [anime]
+  intro: ["在近未来的新埼玉，忍者杀手追捕杀害自己家人的忍者。", "In futuristic Neo-Saitama, Ninja Slayer hunts the ninjas who killed his family."]
+- slug: hayate-the-combat-butler
+  zh: "旋风管家"
+  en: "Hayate the Combat Butler"
+  kinds: [anime]
+  intro: ["被债务追着跑的绫崎飒成了三千院凪的管家，麻烦也跟着进了门。", "Debt-ridden Hayate becomes Nagi Sanzenin's butler and brings plenty of trouble with him."]
+- slug: mitsuboshi-colors
+  zh: "三颗星彩色冒险"
+  en: "Mitsuboshi Colors"
+  kinds: [anime]
+  intro: ["三个孩子组成 Colors 小队，把上野街头当作自己的冒险地图。", "Three children form the Colors and treat the streets of Ueno as their adventure map."]
+- slug: squid-girl
+  zh: "侵略！？乌贼娘"
+  en: "Squid Girl"
+  kinds: [anime]
+  intro: ["想占领陆地的乌贼娘来到海边，最终却在海之家帮忙。", "Squid Girl comes ashore to invade humanity and ends up working at a beach restaurant."]
+- slug: gabriel-dropout
+  zh: "珈百璃的堕落"
+  en: "Gabriel DropOut"
+  kinds: [anime]
+  intro: ["天使珈百璃来到人间上学，结果迷上游戏，日子越过越懒。", "Gabriel comes to Earth as a model angel, discovers video games, and happily slacks off."]
+- slug: welcome-to-japari-park
+  zh: "欢迎来到加帕里公园"
+  en: "Welcome to Japari Park"
+  kinds: [anime]
+  intro: ["一部发生在加帕里公园的短篇动画，讲述公园里的朋友们早先的冒险。", "A short anime about an earlier adventure among the Friends of Japari Park."]
+- slug: kamikatsu
+  zh: "无神世界的神明活动"
+  en: "KamiKatsu: Working for God in a Godless World"
+  kinds: [anime]
+  intro: ["征人在一个没有神的世界醒来，却又遇见了自称是神的御灵。", "Yukito wakes up in a world without gods and meets Mitama, who insists she is one."]
+- slug: uncle-from-another-world
+  zh: "异世界舅舅"
+  en: "Uncle from Another World"
+  kinds: [anime]
+  intro: ["舅舅苏醒后带着异世界的魔法，也带回来一肚子往事。", "An uncle wakes up with magic from another world and plenty of stories about his time there."]
+- slug: grand-blue
+  zh: "碧蓝之海"
+  en: "Grand Blue Dreaming"
+  kinds: [anime]
+  intro: ["北原伊织来到海边读大学，走进了一个又潜水又胡闹的社团。", "Iori moves to the coast for college and joins a diving club as fond of chaos as it is of the sea."]

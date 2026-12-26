@@ -60,7 +60,7 @@ h2 { font-size: clamp(1.4rem, 3vw, 1.9rem); }
 .preferences { gap: 6px; }
 .language,.original { font-size: .78rem; color: var(--muted); }
 .language { padding-inline: 5px; }
-.language:hover,.text-link:hover,.back:hover,.read-next a:hover,.sources a:hover { text-decoration: underline; text-underline-offset: .28em; }
+.language:hover,.text-link:hover,.back:hover,.read-next a:hover { text-decoration: underline; text-underline-offset: .28em; }
 .theme-toggle { width: 40px; border: 0; background: none; cursor: pointer; border-radius: 50%; }
 .theme-toggle:hover { background: var(--surface); }
 .theme-toggle svg { width: 18px; height: 18px; stroke: currentColor; fill: none; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
@@ -99,7 +99,7 @@ button.reader-edit { cursor: pointer; }
 .action { margin-top: 24px; color: var(--accent); font-size: .85rem; font-weight: 600; }
 .action span { margin-inline-start: 3px; }
 .lead--text { grid-template-columns: 1fr; }
-.lead:hover h2,.recent-item:hover h3,.entries a:hover strong,.shelf-item>a:hover strong,.topic-note:hover h2,.projects a:hover .project-title { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .18em; }
+.lead:hover h2,.recent-item:hover h3,.entries a:hover strong,.shelf-item:hover strong,.topic-note:hover h2,.projects a:hover .project-title { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .18em; }
 .recent-list { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 24px; margin-top: 28px; }
 .recent-item { display: flex; align-items: flex-start; gap: 14px; min-width: 0; }
 .recent-item img { flex: none; width: clamp(56px, 6vw, 76px); aspect-ratio: 5/7; border-radius: 2px; object-fit: cover; }
@@ -211,9 +211,7 @@ button.reader-edit { cursor: pointer; }
 .personal-note__cover span { position: absolute; inset: 50% auto auto 50%; translate: -50% -50%; background: #171917cc; color: white; border-radius: 50%; padding: 8px 16px; }
 .shelf { display: grid; grid-template-columns: repeat(auto-fill, minmax(145px, 1fr)); gap: 28px 18px; margin-top: 28px; }
 .shelf-item img { width: 100%; aspect-ratio: 5/7; object-fit: cover; border-radius: 3px; background: var(--surface); }
-.shelf-item strong,.shelf-item small { display: block; margin-top: 6px; }
-.shelf-item small { color: var(--accent); }
-.sources { display: flex; flex-wrap: wrap; gap: 4px 10px; color: var(--muted); font-size: .75rem; }
+.shelf-item strong { display: block; margin-top: 6px; }
 @media (max-width: 680px) {
   .nav-row { min-height: 56px; gap: 5px; }
   .main-nav { gap: clamp(9px, 3.5vw, 22px); }

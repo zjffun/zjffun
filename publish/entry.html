@@ -39,6 +39,8 @@
   <h1><%- entry.title %></h1>
   <% if (entry.cover) { %>
     <img class="reader-cover" src="<%- entry.cover.src %>" width="<%- entry.cover.width %>" height="<%- entry.cover.height %>" alt="<%- zh ? '《' + entry.title + '》封面' : 'Cover of ' + entry.title %>">
+  <% } else if (entry.poster) { %>
+    <img class="reader-cover" src="<%- entry.image %>" alt="<%- zh ? '《' + entry.title + '》封面' : 'Cover of ' + entry.title %>">
   <% } %>
   <div class="prose"><%= body %><% if (!entry.updated && !body.trim()) { %><p class="muted"><%- t.pending %></p><% } %></div>
   <% if (related.length) { %><nav class="read-next" aria-label="<%- t.other %>"><h2 class="small-heading"><%- t.other %></h2>
