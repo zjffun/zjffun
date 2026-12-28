@@ -176,6 +176,14 @@
     - 读马修·沃克的《我们为什么要睡觉？》，我开始琢磨睡觉算不算爱好。
     - Matthew Walker’s Why We Sleep got me wondering whether sleeping counts as a hobby.
   cover: {src: /covers/why-we-sleep.webp, width: 250, height: 360}
+- slug: the-texture-of-poverty
+  zh: 贫穷的质感
+  en: The Texture of Poverty
+  kinds: [book]
+  intro:
+    - 读王梆的《贫穷的质感》，想起自己对低成本旅行的向往和第一次去新加坡的见闻。
+    - Wang Bang’s The Texture of Poverty reminded me of my plans to travel on a budget and my first trip to Singapore.
+  cover: {src: /covers/the-texture-of-poverty.webp, width: 250, height: 333}
 - slug: the-stranger
   zh: 局外人
   en: "The Stranger"
